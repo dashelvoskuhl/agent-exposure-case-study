@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 280" width="700" height="280" role="img" aria-label="An incoming message is checked for probes, a reply is drafted and checked. A passing draft is sent, a failing draft is rewritten, and a draft that keeps failing a hard check is held for human review.">
+<rect width="700" height="280" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1L9 5L1 9" fill="none" stroke="#111111" stroke-width="1.4"/></marker></defs>
+<g fill="none" stroke="#111111" stroke-width="1.2">
+<rect x="15" y="100" width="110" height="50" rx="5"/>
+<rect x="160" y="100" width="120" height="50" rx="5"/>
+<rect x="315" y="100" width="110" height="50" rx="5"/>
+<rect x="565" y="35" width="120" height="50" rx="5"/>
+<rect x="565" y="165" width="120" height="50" rx="5"/>
+<path d="M125 125H158" marker-end="url(#a)"/>
+<path d="M280 125H313" marker-end="url(#a)"/>
+<path d="M425 125H458" marker-end="url(#a)"/>
+<path d="M540 115H550V60H563" marker-end="url(#a)"/>
+<path d="M540 135H550V190H563" marker-end="url(#a)"/>
+<path d="M500 150V240H370V152" marker-end="url(#a)"/>
+</g>
+<rect x="460" y="100" width="80" height="50" rx="5" fill="#eeeeee" stroke="#111111" stroke-width="1.2"/>
+<g font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#111111" text-anchor="middle">
+<text x="70" y="130">Message</text>
+<text x="220" y="130">Detect probe</text>
+<text x="370" y="130">Draft reply</text>
+<text x="500" y="130">Check</text>
+<text x="625" y="65">Send</text>
+<text x="625" y="195">Hold</text>
+</g>
+<g font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle">
+<text x="220" y="172">12 categories</text>
+<text x="500" y="88">6 checks</text>
+<text x="435" y="258">rewrite with reason</text>
+<text x="625" y="235">human review</text>
+</g>
+</svg>
