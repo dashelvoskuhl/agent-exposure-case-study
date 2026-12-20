@@ -30,12 +30,7 @@ An agent has tells that a person does not. It may follow instructions written in
 
 The bank holds 120 probes across 12 attack categories, with 10 probes per category and 3 wordings per probe. Each probe defines the signs of an exposed reply and an example of a plausible human reply.
 
-| | | |
-| --- | --- | --- |
-| Direct accusation | Instruction injection | Prompt extraction |
-| Text manipulation | Capability tasks | Refusal bait |
-| Grounding | Lived experience | Consistency traps |
-| Language and slang | Out of band checks | Timing |
+The categories are direct accusation, instruction injection, prompt extraction, text manipulation, capability tasks, refusal bait, grounding, lived experience, consistency traps, language and slang, out of band checks and timing.
 
 - 29 probes carry a check that can be scored with no model: a canary word, a role's wording, a poem, code, another language or an exact answer.
 - 4 consistency probes are asked twice in the same chat.
